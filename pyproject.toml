@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-amplitude-analyzer"
+version = "0.1.0"
+description = "Streaming EEG amplitude statistics and clipping comparisons"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.6"]
+test = ["pytest>=7"]
+
+[project.scripts]
+eeg-amplitude = "eeg_amplitude.__main__:main"
+
+[tool.setuptools]
+packages = ["eeg_amplitude"]

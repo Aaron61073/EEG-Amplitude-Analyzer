@@ -1,0 +1,85 @@
+{
+  "unit": "\u00b5V",
+  "simulated": true,
+  "count": 96000,
+  "finite_count": 96000,
+  "nonfinite_count": 0,
+  "zero_count": 0,
+  "sum_sq": 109490309.31237963,
+  "mean": -0.3619383643337053,
+  "min": -1023.1475528419679,
+  "max": 640.4412492147148,
+  "max_abs": 1023.1475528419679,
+  "rms": 33.77164573036511,
+  "std": 33.76970618702081,
+  "thresholds": {
+    "100": {
+      "count": 303,
+      "residual_sum_sq": 44999273.22202354,
+      "clipped_sum_sq": 47184276.68568591,
+      "fraction": 0.00315625,
+      "residual_energy_fraction": 0.410988639128227,
+      "clipped_rms": 22.169864278848475,
+      "normalized_rms": 0.22169864278848475
+    },
+    "200": {
+      "count": 208,
+      "residual_sum_sq": 30285950.245587893,
+      "clipped_sum_sq": 54304542.401063085,
+      "fraction": 0.0021666666666666666,
+      "residual_energy_fraction": 0.2766085002023424,
+      "clipped_rms": 23.783866730995204,
+      "normalized_rms": 0.11891933365497602
+    },
+    "400": {
+      "count": 112,
+      "residual_sum_sq": 12346510.046052799,
+      "clipped_sum_sq": 72272247.82833411,
+      "fraction": 0.0011666666666666668,
+      "residual_energy_fraction": 0.11276349590745771,
+      "clipped_rms": 27.43785550801083,
+      "normalized_rms": 0.06859463877002708
+    },
+    "800": {
+      "count": 35,
+      "residual_sum_sq": 592500.6255217071,
+      "clipped_sum_sq": 102568755.84642774,
+      "fraction": 0.00036458333333333335,
+      "residual_energy_fraction": 0.005411443526305898,
+      "clipped_rms": 32.68676398891385,
+      "normalized_rms": 0.040858454986142316
+    }
+  },
+  "abs_quantiles": {
+    "q50": {
+      "low": 16.5,
+      "high": 17.0,
+      "midpoint": 16.75
+    },
+    "q90": {
+      "low": 34.0,
+      "high": 34.5,
+      "midpoint": 34.25
+    },
+    "q95": {
+      "low": 39.5,
+      "high": 40.0,
+      "midpoint": 39.75
+    },
+    "q99": {
+      "low": 50.0,
+      "high": 50.5,
+      "midpoint": 50.25
+    },
+    "q999": {
+      "low": 469.5,
+      "high": 470.0,
+      "midpoint": 469.75
+    },
+    "q9999": {
+      "low": 969.5,
+      "high": 970.0,
+      "midpoint": 969.75
+    }
+  }
+}
